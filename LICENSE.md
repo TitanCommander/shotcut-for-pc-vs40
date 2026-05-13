@@ -1,4 +1,4 @@
-# 
+# Get the ultimate Shotcut for PC | Shotcut for Windows extension with Shotcut for PC | Shotcut for Windows custom Extension: video-stabilization & multi-track-editing. Featuring
 
 
 
